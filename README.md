@@ -22,9 +22,6 @@
   <a href="https://www.linkedin.com/in/alminanurkotan">
     <img src="https://img.shields.io/badge/LinkedIn-Almina%20Nur%20Kotan-0D1117?style=for-the-badge&logo=linkedin&logoColor=F8DCE8" alt="LinkedIn Profile"/>
   </a>
-  <a href="mailto:alminanurkotan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D979A5?style=for-the-badge&logo=gmail&logoColor=0D1117" alt="Email Contact"/>
-  </a>
 </p>
 
 </div>
@@ -42,7 +39,7 @@ I study **Artificial Intelligence & Machine Learning** at **Manisa Celal Bayar U
 | [EdgeVision](https://github.com/almina-nur/EdgeVision) | ONNX model-format comparisons, a FastAPI and React demo, and Docker Compose checks |
 | [ModelWatch](https://github.com/almina-nur/modelwatch) | MLflow model serving, drift monitoring, and alert history |
 | [Signal Integrity Lab](https://github.com/almina-nur/signal-integrity-lab) | Wave simulation, authenticated sensor packets, and classifier evaluation under noise |
-| [CyberGraph](https://github.com/almina-nur/CyberGraph-) | Search and relationship exploration for public threat intelligence |
+| [CyberGraph](https://github.com/almina-nur/CyberGraph) | Search and relationship exploration for public threat intelligence |
 | [Dataset Check](https://github.com/almina-nur/dataset-check) | A tested Python CLI for checking CSV files against column rules |
 
 ---
