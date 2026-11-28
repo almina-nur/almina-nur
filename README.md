@@ -15,17 +15,12 @@
   <i>Computer Vision · Edge AI · AI Security</i>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=D979A5&center=true&vCenter=true&width=620&lines=Building+resilient+and+lightweight+AI+systems.;Deploying+real-time+Computer+Vision+at+the+Edge.;Exploring+AI+Security+and+Adversarial+Robustness.;Turning+research+curiosity+into+production+code." alt="Typing Animation" />
-
 <p>
   <a href="https://github.com/almina-nur">
     <img src="https://img.shields.io/badge/GitHub-almina--nur-0D1117?style=for-the-badge&logo=github&logoColor=F8DCE8" alt="GitHub Profile"/>
   </a>
   <a href="https://www.linkedin.com/in/alminanurkotan">
     <img src="https://img.shields.io/badge/LinkedIn-Almina%20Nur%20Kotan-0D1117?style=for-the-badge&logo=linkedin&logoColor=F8DCE8" alt="LinkedIn Profile"/>
-  </a>
-  <a href="mailto:alminanurkotan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D979A5?style=for-the-badge&logo=gmail&logoColor=0D1117" alt="Email Contact"/>
   </a>
 </p>
 
@@ -35,22 +30,17 @@
 
 ## About Me
 
-I am an **Artificial Intelligence & Machine Learning** student at **Manisa Celal Bayar University**, focusing on **Computer Vision**, **Edge AI**, and **AI Security**. Rather than stopping at benchmark accuracy, I focus on end-to-end engineering — designing models that remain **fast, lightweight, and secure** under real-world operational constraints.
+I study **Artificial Intelligence & Machine Learning** at **Manisa Celal Bayar University**. My portfolio covers computer vision, model monitoring, and defensive security analysis.
 
-- **Computer Vision & Edge AI:** Real-time object detection, YOLO architectures, and post-training quantization (FP32 / INT8) via ONNX Runtime.
-- **AI Security & Robustness:** Adversarial evasion testing, prompt-injection resilience, and air-gapped local LLM evaluation.
-- **Applied ML & MLOps:** Feature engineering, gradient boosting ensembles, and reproducible experiment tracking.
+## Selected Projects
 
-```python
-class AlminaNurKotan:
-    role = "AI & ML Student"
-    institution = "Manisa Celal Bayar University"
-    current_work = [
-        "Real-time aerial object detection & INT8 quantization (EdgeVision)",
-        "Adversarial robustness & local LLM security evaluation"
-    ]
-    motto = "Precision in theory, resilience in deployment."
-```
+| Project | What it demonstrates |
+| --- | --- |
+| [EdgeVision](https://github.com/almina-nur/EdgeVision) | ONNX model-format comparisons, a FastAPI and React demo, and Docker Compose checks |
+| [ModelWatch](https://github.com/almina-nur/modelwatch) | MLflow model serving, drift monitoring, and alert history |
+| [Signal Integrity Lab](https://github.com/almina-nur/signal-integrity-lab) | Wave simulation, authenticated sensor packets, and classifier evaluation under noise |
+| [CyberGraph](https://github.com/almina-nur/CyberGraph) | Search and relationship exploration for public threat intelligence |
+| [Dataset Check](https://github.com/almina-nur/dataset-check) | A tested Python CLI for checking CSV files against column rules |
 
 ---
 
